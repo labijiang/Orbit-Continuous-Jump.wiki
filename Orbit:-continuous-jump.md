@@ -1,0 +1,1 @@
+Orbit: continuous jump is an agile action game. The center of the track is our destination. The player's task is to successfully transport the ball to the center of the track. The layers of track are your biggest challenge, carefully avoiding the small balls on the track and successfully reaching the center of the circle.
